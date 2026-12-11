@@ -1,0 +1,5 @@
+# Archivos generados por Java
+/build/
+
+# Archivos compilados
+*.class
